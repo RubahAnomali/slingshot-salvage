@@ -6,6 +6,8 @@ You fly a small ship through a sector of planets. Salvage pods are already in or
 
 The look is a cyanotype blueprint: flat paper blue, thin ink lines, dashed construction geometry, two spot inks (gold = cargo, orange = hostile).
 
+**[Play in your browser](https://rubahanomali.vercel.app/games/slingshot-salvage/)** · Keyboard required.
+
 ## Run it
 
 ```bash
